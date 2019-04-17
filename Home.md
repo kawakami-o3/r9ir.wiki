@@ -9,3 +9,5 @@ memo
 * https://github.com/kawakami-o3/rcc/commit/0b5563eba8e9592d26783370d08ce2b6b2f8f26c
   * Rc<RefCell<>> 置き換えつらかった
   * たしかVarでも同じように結構な書き換えをやったはず
+  * 変更がこれだけ多いとミスも混入するのでデバッグが大変
+  * 実際に不必要な処理をコピペで追加して探し当てるのに苦労した(switch in gen_ir)
