@@ -12,3 +12,5 @@ memo
   * 変更がこれだけ多いとミスも混入するのでデバッグが大変
     * switch(gen_ir) で、不必要な処理をコピペで追加してしまっていた
     * case(gen_ir) で、set_outの実装漏れがあった
+
+* ac74d2e Make the IR three-address form.
