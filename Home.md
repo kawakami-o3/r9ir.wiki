@@ -14,3 +14,7 @@ memo
     * case(gen_ir) で、set_outの実装漏れがあった
 
 * ac74d2e Make the IR three-address form.
+
+* vec_union1
+  * マクロなら書ける？
+  * 他の方法でも記述できないか
