@@ -20,3 +20,6 @@ memo
 * vec_union1
   * マクロなら書ける？
   * 他の方法でも記述できないか
+
+
+https://github.com/lemire/fast_double_parser
